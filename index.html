@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature as Canvas | Agnal Steaphan</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --text-color: #e0e0e0;
+            --accent-color: #888;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* The Scrolling Text */
+        .marquee {
+            width: 100vw;
+            padding: 20px 0;
+            background: #0a0a0a;
+            border-bottom: 1px solid #1a1a1a;
+            overflow: hidden;
+            white-space: nowrap;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .marquee span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scroll 20s linear infinite;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: lowercase;
+            color: var(--accent-color);
+        }
+
+        @keyframes scroll {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+
+        /* Header Section */
+        header {
+            margin-top: 100px;
+            padding: 40px 10%;
+        }
+
+        h1 {
+            font-weight: 300;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .bio {
+            max-width: 600px;
+            line-height: 1.6;
+            color: var(--accent-color);
+        }
+
+        /* Photo Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+            padding: 0 10% 100px 10%;
+        }
+
+        .grid-item {
+            background: #111;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+
+        .grid-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            filter: grayscale(20%);
+        }
+
+        .grid-item img:hover {
+            transform: scale(1.05);
+            filter: grayscale(0%);
+        }
+
+        footer {
+            padding: 40px 10%;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #444;
+            border-top: 1px solid #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="marquee">
+        <span>take a look — nature as canvas — take a look — nature as canvas — take a look — nature as canvas —</span>
+    </div>
+
+    <header>
+        <h1>nature as canvas</h1>
+        <p class="bio">
+            agnal steaphan / macro & ambient photography.<br>
+            capturing the intricate textures of the natural world through a Sony α6300.
+        </p>
+    </header>
+
+    <div class="grid">
+        <div class="grid-item"><img src="your-image-1.jpg" alt="Macro Shot"></div>
+        <div class="grid-item"><img src="your-image-2.jpg" alt="Landscape"></div>
+        <div class="grid-item"><img src="your-image-3.jpg" alt="Nature"></div>
+        <div class="grid-item"><img src="your-image-4.jpg" alt="Macro Detail"></div>
+    </div>
+
+    <footer>
+        &copy; 2026 agnal steaphan. all rights reserved.
+    </footer>
+
+</body>
+</html>
